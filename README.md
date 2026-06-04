@@ -17,6 +17,7 @@ the connected branch will deploy automatically.
 - Keep the site English-facing and quiet.
 - Use HTML/CSS only unless a future need is explicitly approved.
 - Keep Substack labeled as `Clara Wren Letters`.
+- Official Substack: `https://clarawrenstudio.substack.com`.
 - Official X account: `https://x.com/clarawrenstudio`.
 - Replace any `data-needs-url` placeholder when the official URL is confirmed.
 - Do not publish unreleased private YouTube URLs on this public site.
